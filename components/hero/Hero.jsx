@@ -23,7 +23,7 @@ export default function Hero() {
               alt=""
               width={799}
               height={433}
-              priority
+              preload
             />
           </div>
         </div>

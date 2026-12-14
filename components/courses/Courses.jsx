@@ -21,7 +21,7 @@ export default function Courses({ data, category, title, description }) {
     // Filter courses by language
     return selectedLanguage
       ? categoryData.courses.filter(
-          (course) => course.language === selectedLanguage
+          (course) => course.language === selectedLanguage,
         )
       : categoryData.courses; // Return all courses if no language is selected
   }, [data, category, selectedLanguage]);
@@ -50,6 +50,7 @@ export default function Courses({ data, category, title, description }) {
                     src={course.thumbnail}
                     alt={`${course.title}, ${course.author}, Duración: ${course.duration}, Idioma: ${course.language}.`}
                     fill
+                    unoptimized
                   />
                 </div>
               </Link>

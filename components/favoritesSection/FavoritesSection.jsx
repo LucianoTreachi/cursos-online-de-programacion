@@ -27,7 +27,8 @@ export default function FavoritesSection() {
                     src={course.thumbnail}
                     alt={`Curso guardado: ${course.title}, ${course.author}, ${course.duration}.`}
                     fill
-                    priority
+                    loading="lazy"
+                    unoptimized
                   />
                 </div>
               </Link>

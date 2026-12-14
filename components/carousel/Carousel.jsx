@@ -35,7 +35,7 @@ export default function Carousel({ courses, category }) {
       setSlideIndex(activeIndex);
       sessionStorage.setItem(`lastSlideIndex-${category}`, activeIndex);
     },
-    [category]
+    [category],
   );
 
   return (
@@ -69,6 +69,7 @@ export default function Carousel({ courses, category }) {
                 alt={`${course.title}, ${course.author}, Duración: ${course.duration}, Idioma: ${course.language}.`}
                 fill
                 loading="lazy"
+                unoptimized
               />
             </div>
           </Link>

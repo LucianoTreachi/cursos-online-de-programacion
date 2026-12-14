@@ -5,10 +5,10 @@ const nextConfig = {
       {
         protocol: "https",
         hostname: "*",
-      }
-    ]
+      },
+    ],
+    minimumCacheTTL: 2678400,
   },
-  // reactStrictMode: false,
 };
 
 export default nextConfig;

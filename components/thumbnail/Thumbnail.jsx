@@ -11,7 +11,8 @@ export default function Thumbnail({ thumbnail, title }) {
           src={thumbnail}
           alt={title}
           fill
-          priority
+          loading="lazy"
+          unoptimized
         />
         <YoutubeIcon className={styles.icon} />
       </button>
